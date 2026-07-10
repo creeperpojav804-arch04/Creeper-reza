@@ -1,0 +1,6 @@
+{
+  "name": "Simple Stream Player",
+  "description": "A lightweight and versatile video and live stream player supporting YouTube, Aparat, and direct stream links (HLS, DASH, MP4).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
